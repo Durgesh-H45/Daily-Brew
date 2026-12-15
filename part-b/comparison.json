@@ -1,0 +1,39 @@
+{
+  "pricing": {
+    "model": "gemini-3.5-flash-lite",
+    "input_usd_per_million": 0.3,
+    "output_usd_per_million": 2.5,
+    "usd_to_inr": 92.39,
+    "pricing_date": "2026-12-14"
+  },
+  "baseline": {
+    "questions": 15,
+    "llm_calls": 15,
+    "skipped_calls": 0,
+    "failed_calls": 0,
+    "llm_attempts": 15,
+    "avg_input_tokens_all": 1295.5333333333333,
+    "avg_output_tokens_all": 30.333333333333332,
+    "avg_input_tokens_per_llm_call": 1295.5333333333333,
+    "avg_output_tokens_per_llm_call": 30.333333333333332,
+    "missing_input_counts": 0,
+    "missing_output_counts": 0,
+    "avg_latency_s": 1.7610442266799509,
+    "estimated_inr_per_1000_questions": 42.91453906666666
+  },
+  "optimized": {
+    "questions": 15,
+    "llm_calls": 11,
+    "skipped_calls": 4,
+    "failed_calls": 0,
+    "llm_attempts": 11,
+    "avg_input_tokens_all": 291.6666666666667,
+    "avg_output_tokens_all": 26.533333333333335,
+    "avg_input_tokens_per_llm_call": 397.72727272727275,
+    "avg_output_tokens_per_llm_call": 36.18181818181818,
+    "missing_input_counts": 0,
+    "missing_output_counts": 0,
+    "avg_latency_s": 0.9582912866336604,
+    "estimated_inr_per_1000_questions": 14.212661666666666
+  }
+}

@@ -1,0 +1,4 @@
+id: kb-015
+topic: damaged-orders
+keywords: damaged delivery, leaking bottle, broken seal, wrong item, photo, replacement, refund
+text: Demo policy: Report damaged or incorrect items to support within 48 hours of delivery. Include the order number and photos of the item and packaging. Support will review whether a replacement or refund applies.

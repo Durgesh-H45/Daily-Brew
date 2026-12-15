@@ -1,0 +1,4 @@
+id: kb-016
+topic: refunds
+keywords: approved refund, original payment method, bank processing, refund status, paisa wapas
+text: Demo refund policy: Approved refunds go back to the original payment method. Once issued, they generally appear within 5–7 business days, depending on the payment provider.

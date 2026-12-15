@@ -1,0 +1,4 @@
+id: kb-014
+topic: order-changes
+keywords: wrong address, change address, edit order, before shipping, order number
+text: Demo order policy: Contact support with the order number to request a shipping address change before dispatch. Once the order ships, Daily Brew cannot edit the shipping address.

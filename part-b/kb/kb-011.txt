@@ -1,0 +1,4 @@
+id: kb-011
+topic: caffeine
+keywords: half bottle, half serving, 100 ml, caffeine per serving, added milk, ice
+text: Demo serving example: Half of a 200 ml Daily Brew cold brew bottle is 100 ml and contains about 75 mg of caffeine. Adding plain milk, water, or ice to that serving does not change how much caffeine is in it.

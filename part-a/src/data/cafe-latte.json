@@ -1,0 +1,23 @@
+{
+  "id": "cafe-latte",
+  "menuName": "Café Latte",
+  "name": "Daily Brew Café Latte",
+  "image": "Coffee-3.jpg",
+  "price": 190,
+  "benefits": [
+    "A shot of espresso softened with steamed milk.",
+    "Finished with a thin layer of silky foam.",
+    "Made to order at the café."
+  ],
+  "ingredients": "Espresso and steamed whole milk. Contains milk.",
+  "howToServe": "Enjoy hot while the milk is silky. Stir before sipping if you add sugar.",
+  "faqs": [
+    { "question": "What size is a latte?", "answer": "A regular latte is served in a 240 ml cup." },
+    { "question": "Does it contain dairy?", "answer": "Yes. The standard recipe uses whole milk." },
+    { "question": "Does it come sweetened?", "answer": "The standard latte has no added sugar." },
+    { "question": "How many espresso shots are in it?", "answer": "One espresso shot in a regular latte." }
+  ],
+  "reviews": [
+    { "name": "Nisha", "rating": 5, "text": "Silky foam and a mellow coffee flavour. My usual with breakfast." }
+  ]
+}

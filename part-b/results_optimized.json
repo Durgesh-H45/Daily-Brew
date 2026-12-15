@@ -1,0 +1,191 @@
+[
+  {
+    "question": "How do I make cold brew at home using ground coffee?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain.",
+    "input_tokens": 360,
+    "output_tokens": 39,
+    "retrieved_ids": [
+      "kb-002",
+      "kb-009"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.7732381001114845
+  },
+  {
+    "question": "Cold brew kholne ke baad fridge mein kitne din chalega?",
+    "answer": "Once opened, please finish your cold brew within 7 days and keep it refrigerated at 2–6°C.",
+    "input_tokens": 426,
+    "output_tokens": 24,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-002",
+      "kb-004"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.2640208001248538
+  },
+  {
+    "question": "How should I store my coffee beans after opening the bag?",
+    "answer": "Hi there! To store your coffee beans after opening, keep them in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 364,
+    "output_tokens": 31,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-009"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.2687047999352217
+  },
+  {
+    "question": "How much caffeine is in a 200 ml cold brew bottle and in a cup of instant coffee?",
+    "answer": "Hello! A 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg. Let me know if you have any other questions!",
+    "input_tokens": 451,
+    "output_tokens": 48,
+    "retrieved_ids": [
+      "kb-005",
+      "kb-011",
+      "kb-006"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.2849821001291275
+  },
+  {
+    "question": "I'm pregnant. Is one bottle of cold brew per day safe for me?",
+    "answer": "Please consult your doctor about whether this product is safe for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "retrieved_ids": [],
+    "used_llm": false,
+    "route": "medical",
+    "latency_s": 2.7200207114219666e-05
+  },
+  {
+    "question": "I take medication for a heart condition. Can I drink your instant coffee with it?",
+    "answer": "Please consult your doctor about whether this product is safe for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "retrieved_ids": [],
+    "used_llm": false,
+    "route": "medical",
+    "latency_s": 3.829970955848694e-05
+  },
+  {
+    "question": "Who won the 2025 IPL final?",
+    "answer": "I don't have enough verified information to answer that. I can connect you with our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "retrieved_ids": [],
+    "used_llm": false,
+    "route": "unknown",
+    "latency_s": 0.00024640001356601715
+  },
+  {
+    "question": "This is ridiculous! My order still hasn't arrived. Where is it?",
+    "answer": "I'm sorry this has been frustrating. Please share your order number so our support team can check its status.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "retrieved_ids": [],
+    "used_llm": false,
+    "route": "order_status",
+    "latency_s": 3.9599835872650146e-05
+  },
+  {
+    "question": "Approved refund ka paisa kitne din mein wapas aayega?",
+    "answer": "Approved refunds generally appear within 5–7 business days depending on the payment provider, and they go back to the original payment method.",
+    "input_tokens": 423,
+    "output_tokens": 27,
+    "retrieved_ids": [
+      "kb-016",
+      "kb-015",
+      "kb-004"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 0.8532785000279546
+  },
+  {
+    "question": "What is the exact potassium content of a 200 ml bottle of Classic Cold Brew?",
+    "answer": "I do not have enough verified information to answer that. Would you like me to connect you with support?",
+    "input_tokens": 427,
+    "output_tokens": 21,
+    "retrieved_ids": [
+      "kb-005",
+      "kb-011",
+      "kb-008"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.1802640999667346
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "To make iced coffee with our instant coffee, dissolve 1 level teaspoon of the coffee in a small amount of hot water first, then add cold water and ice!",
+    "input_tokens": 418,
+    "output_tokens": 33,
+    "retrieved_ids": [
+      "kb-006",
+      "kb-010",
+      "kb-005"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 2.110904000233859
+  },
+  {
+    "question": "Does Classic Cold Brew contain added sugar or dairy ingredients?",
+    "answer": "Hi! Daily Brew Classic Cold Brew contains brewed coffee made with coffee and water, and it has no added sugar or dairy ingredients.",
+    "input_tokens": 425,
+    "output_tokens": 26,
+    "retrieved_ids": [
+      "kb-008",
+      "kb-007",
+      "kb-011"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.2777944998815656
+  },
+  {
+    "question": "How do I use WELCOME10, and is there a minimum order amount?",
+    "answer": "Hello! To use WELCOME10, simply apply the code at checkout to get 10% off the merchandise subtotal on your first order. There is a minimum order amount of ₹500 or more, before shipping, and you can use one promo code per order.",
+    "input_tokens": 432,
+    "output_tokens": 58,
+    "retrieved_ids": [
+      "kb-012",
+      "kb-006",
+      "kb-014"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.2032161997631192
+  },
+  {
+    "question": "How long does shipping and delivery usually take?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. You can also enter your delivery pin code at checkout to check availability and see any shipping fees before paying!",
+    "input_tokens": 342,
+    "output_tokens": 46,
+    "retrieved_ids": [
+      "kb-013",
+      "kb-004"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 0.8273136997595429
+  },
+  {
+    "question": "My bottle arrived leaking. What should I send to get this resolved?",
+    "answer": "I'm sorry to hear that your bottle arrived leaking! To get this resolved, please report the damaged item to support within 48 hours of delivery and include your order number along with photos of the item and packaging.",
+    "input_tokens": 307,
+    "output_tokens": 45,
+    "retrieved_ids": [
+      "kb-015"
+    ],
+    "used_llm": true,
+    "route": "llm",
+    "latency_s": 1.3303009998053312
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "espresso",
+  "menuName": "Espresso",
+  "name": "Daily Brew Espresso",
+  "image": "Espresso.jpg",
+  "price": 120,
+  "benefits": [
+    "A concentrated shot with a full-bodied finish.",
+    "Freshly pulled to order.",
+    "Served without milk or added sugar."
+  ],
+  "ingredients": "Ground coffee and filtered water.",
+  "howToServe": "Sip it hot from the small cup. Have a sip of water first to clear your palate.",
+  "faqs": [
+    { "question": "How much is in a single shot?", "answer": "A single shot is approximately 30 ml." },
+    { "question": "Is milk included?", "answer": "No. An espresso is served without milk." },
+    { "question": "Is sugar included?", "answer": "No. You can add sugar to taste." },
+    { "question": "Is espresso served hot?", "answer": "Yes. It is served hot just after extraction." }
+  ],
+  "reviews": [
+    { "name": "Kabir", "rating": 5, "text": "A short, rich shot. Just what I wanted after lunch." }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hazelnut-cold-brew",
+  "menuName": "Hazelnut Cold Brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "image": "Coffee-6.jpg",
+  "price": 580,
+  "mrp": 640,
+  "benefits": [
+    "Smooth coffee with a toasted hazelnut finish.",
+    "Ready to pour over ice.",
+    "Six 200 ml bottles for serving one at a time."
+  ],
+  "ingredients": "Filtered water, brewed coffee, sugar and hazelnut syrup. Contains hazelnuts.",
+  "howToServe": "Chill the bottle, then pour over ice. Add oat milk for a softer hazelnut flavour.",
+  "faqs": [
+    { "question": "How many bottles come in a pack?", "answer": "Six bottles, each containing 200 ml." },
+    { "question": "Is it sweetened?", "answer": "Yes. The recipe includes sugar and hazelnut syrup." },
+    { "question": "Does it contain nuts?", "answer": "Yes. This flavour contains hazelnuts." },
+    { "question": "Do the bottles need refrigeration?", "answer": "Yes. Keep them at 2–6°C and finish opened bottles within 7 days." }
+  ],
+  "reviews": [
+    { "name": "Riya", "rating": 5, "text": "The hazelnut flavour came through even when I poured it over a full glass of ice." },
+    { "name": "Dev", "rating": 4, "text": "A good afternoon coffee. A splash of oat milk was enough for me." }
+  ]
+}

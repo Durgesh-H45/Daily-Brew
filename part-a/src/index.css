@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  color: #faf5ec;
+  background: #10191f;
+  --ink: #10191f;
+  --panel: #18262e;
+  --sky: #a7ddfa;
+  --paper: #faf5ec;
+  --muted: #d3dfe3;
+  --rule: #a7ddfa32;
+  --display: Baskerville, "Palatino Linotype", Georgia, serif;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

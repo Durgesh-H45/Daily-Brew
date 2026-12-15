@@ -1,0 +1,4 @@
+id: kb-009
+topic: products
+keywords: house blend, whole beans, 250 g, medium roast, chocolate notes, filter coffee
+text: Demo product detail: Daily Brew House Blend is sold as a 250 g bag of medium-roast whole beans. It has chocolate tasting notes and can be ground for filter coffee.

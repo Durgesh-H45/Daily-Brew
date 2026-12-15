@@ -1,0 +1,8 @@
+
+google-genai
+python-dotenv
+rank-bm25
+fastapi
+uvicorn[standard]
+pytest
+httpx

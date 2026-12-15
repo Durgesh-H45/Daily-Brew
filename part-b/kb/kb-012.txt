@@ -1,0 +1,4 @@
+id: kb-012
+topic: offers
+keywords: WELCOME10, first order, discount, promo code, checkout, minimum purchase
+text: Demo offer: Apply WELCOME10 at checkout for 10% off the merchandise subtotal on a first order of ₹500 or more, before shipping. Use one promo code per order.

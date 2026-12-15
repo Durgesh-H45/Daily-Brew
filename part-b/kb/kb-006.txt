@@ -1,0 +1,4 @@
+id: kb-006
+topic: brewing
+keywords: instant coffee, preparation, teaspoon, hot water, iced instant coffee
+text: Demo preparation: Stir 1 level teaspoon of Daily Brew Instant Coffee into 150 ml of hot water. To serve it iced, dissolve the coffee in a small amount of hot water first, then add cold water and ice.

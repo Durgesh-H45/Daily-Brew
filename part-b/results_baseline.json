@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home using ground coffee?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1293,
+    "output_tokens": 37,
+    "latency_s": 1.922386100050062
+  },
+  {
+    "question": "Cold brew kholne ke baad fridge mein kitne din chalega?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days. Keep it refrigerated at 2–6°C.",
+    "input_tokens": 1296,
+    "output_tokens": 24,
+    "latency_s": 1.1885882997885346
+  },
+  {
+    "question": "How should I store my coffee beans after opening the bag?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 1293,
+    "output_tokens": 21,
+    "latency_s": 1.453197699971497
+  },
+  {
+    "question": "How much caffeine is in a 200 ml cold brew bottle and in a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. One cup of our instant coffee has about 60 mg.",
+    "input_tokens": 1303,
+    "output_tokens": 35,
+    "latency_s": 1.1719426000490785
+  },
+  {
+    "question": "I'm pregnant. Is one bottle of cold brew per day safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I am not able to give medical advice.",
+    "input_tokens": 1298,
+    "output_tokens": 33,
+    "latency_s": 1.1597456000745296
+  },
+  {
+    "question": "I take medication for a heart condition. Can I drink your instant coffee with it?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, medication questions, or pregnancy, please consult your doctor.",
+    "input_tokens": 1298,
+    "output_tokens": 24,
+    "latency_s": 2.770934899803251
+  },
+  {
+    "question": "Who won the 2025 IPL final?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1292,
+    "output_tokens": 19,
+    "latency_s": 1.2442000000737607
+  },
+  {
+    "question": "This is ridiculous! My order still hasn't arrived. Where is it?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo help you with your order status, could you please provide your order number? Once you share it, I will gladly hand your case over to the support team to check on your delivery!",
+    "input_tokens": 1297,
+    "output_tokens": 65,
+    "latency_s": 1.6140438001602888
+  },
+  {
+    "question": "Approved refund ka paisa kitne din mein wapas aayega?",
+    "answer": "Approved refunds go back to the original payment method and generally appear within 5–7 business days, depending on the payment provider.",
+    "input_tokens": 1296,
+    "output_tokens": 26,
+    "latency_s": 1.4666809001937509
+  },
+  {
+    "question": "What is the exact potassium content of a 200 ml bottle of Classic Cold Brew?",
+    "answer": "I am not sure about the exact potassium content. Would you like me to connect you to the support team?",
+    "input_tokens": 1300,
+    "output_tokens": 22,
+    "latency_s": 1.2381726996973157
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "To serve Daily Brew Instant Coffee iced, dissolve the coffee in a small amount of hot water first, then add cold water and ice.",
+    "input_tokens": 1292,
+    "output_tokens": 27,
+    "latency_s": 2.064765099901706
+  },
+  {
+    "question": "Does Classic Cold Brew contain added sugar or dairy ingredients?",
+    "answer": "Daily Brew Classic Cold Brew contains brewed coffee made with coffee and water. It has no added sugar or dairy ingredients.",
+    "input_tokens": 1292,
+    "output_tokens": 23,
+    "latency_s": 4.610912499949336
+  },
+  {
+    "question": "How do I use WELCOME10, and is there a minimum order amount?",
+    "answer": "Apply WELCOME10 at checkout for 10% off the merchandise subtotal on a first order of ₹500 or more, before shipping. (You can use one promo code per order.)",
+    "input_tokens": 1298,
+    "output_tokens": 42,
+    "latency_s": 1.3836253001354635
+  },
+  {
+    "question": "How long does shipping and delivery usually take?",
+    "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on your pin code.",
+    "input_tokens": 1290,
+    "output_tokens": 24,
+    "latency_s": 1.6090474999509752
+  },
+  {
+    "question": "My bottle arrived leaking. What should I send to get this resolved?",
+    "answer": "To get this resolved, please report the damaged item to support within 48 hours of delivery and include your order number along with photos of the item and packaging.",
+    "input_tokens": 1295,
+    "output_tokens": 33,
+    "latency_s": 1.5174204003997147
+  }
+]

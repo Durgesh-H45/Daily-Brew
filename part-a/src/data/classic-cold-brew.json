@@ -1,0 +1,25 @@
+{
+  "id": "classic-cold-brew",
+  "menuName": "Classic Cold Brew",
+  "name": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "image": "Coffee-5.jpg",
+  "price": 540,
+  "mrp": 600,
+  "benefits": [
+    "Slow-steeped for a smooth finish.",
+    "Unsweetened and ready to drink.",
+    "Six individual 200 ml bottles to chill and share."
+  ],
+  "ingredients": "Filtered water and brewed coffee. No added sugar or dairy ingredients.",
+  "howToServe": "Serve chilled straight from the bottle or pour over ice. Add a splash of milk if you like.",
+  "faqs": [
+    { "question": "Does it need dilution?", "answer": "No. It is ready to drink straight from the bottle." },
+    { "question": "How should I store it?", "answer": "Keep refrigerated at 2–6°C. Finish an opened bottle within 7 days." },
+    { "question": "How much caffeine is in a bottle?", "answer": "About 150 mg per 200 ml bottle." },
+    { "question": "Is sugar added?", "answer": "No. Classic Cold Brew is unsweetened." }
+  ],
+  "reviews": [
+    { "name": "Aarav", "rating": 5, "text": "Smooth over ice and still tastes like coffee when I add milk." },
+    { "name": "Meera", "rating": 4, "text": "Easy to keep chilled for the week. I liked it best straight from the bottle." }
+  ]
+}

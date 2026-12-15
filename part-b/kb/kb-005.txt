@@ -1,0 +1,4 @@
+id: kb-005
+topic: caffeine
+keywords: caffeine content, cold brew bottle, 200 ml, instant coffee, milligrams, mg
+text: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.

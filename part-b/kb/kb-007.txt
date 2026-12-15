@@ -1,0 +1,4 @@
+id: kb-007
+topic: serving
+keywords: classic cold brew, ready to drink, dilute, concentrate, ice, milk
+text: Demo product detail: Daily Brew Classic Cold Brew is ready to drink and requires no dilution. Serve it chilled on its own, over ice, or with a splash of milk or a plant-based drink.

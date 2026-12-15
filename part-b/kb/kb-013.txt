@@ -1,0 +1,4 @@
+id: kb-013
+topic: delivery
+keywords: serviceable pin code, shipping fee, delivery availability, checkout
+text: Demo delivery policy: Enter your delivery pin code at checkout to check availability and see any shipping fee before paying.

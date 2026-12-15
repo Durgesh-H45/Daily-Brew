@@ -1,0 +1,4 @@
+id: kb-010
+topic: storage
+keywords: instant coffee jar, dry spoon, cupboard, moisture, clumping, lid
+text: Demo storage guidance: Keep Daily Brew Instant Coffee in a cool, dry cupboard with the lid closed tightly. Use a dry spoon to keep moisture out of the jar.
